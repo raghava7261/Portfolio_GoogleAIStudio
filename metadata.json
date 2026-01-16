@@ -1,0 +1,8 @@
+{
+  "name": "Raghava Sammeta - AI Engineer Portfolio",
+  "description": "High-end interactive portfolio for Raghava Sammeta featuring Gemini-powered RAG chat, research visualizers, and project explainers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
